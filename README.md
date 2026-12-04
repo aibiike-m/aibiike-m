@@ -1,5 +1,3 @@
-Backend developer focused on building clean and functional web applications.
-
 ## Tech Stack
 
 - **Backend:** Python, Django, Django REST Framework, Django channels, FastAPI
